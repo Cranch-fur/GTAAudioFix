@@ -74,7 +74,7 @@ restored M looping script entities; used=... type5=...
 
 1. Откройте `GTAAudioFix.sln` в Visual Studio 2022 с установленной нагрузкой «Разработка классических приложений на C++».
 2. Выберите конфигурацию `Release | x64` и соберите решение.
-3. Готовая DLL появится в `x64\Release\version.dll`; готовый к использованию `version.dll` также лежит в корне проекта.
+3. Готовая DLL появится в `x64\Release\version.dll`.
 
 Также можно собрать из командной строки разработчика через MSBuild:
 

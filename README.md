@@ -74,7 +74,7 @@ The project is a Visual Studio 2022 solution (`GTAAudioFix.sln`, C++20, x64, MSV
 
 1. Open `GTAAudioFix.sln` in Visual Studio 2022 with the "Desktop development with C++" workload.
 2. Select `Release | x64` and build the solution.
-3. The compiled DLL will be at `x64\Release\version.dll`; the ready-to-use `version.dll` is also in the project root.
+3. The compiled DLL will be at `x64\Release\version.dll`.
 
 You can also build from a Developer Command Prompt with MSBuild:
 

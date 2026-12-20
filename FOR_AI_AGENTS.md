@@ -587,7 +587,7 @@ Unified project:
 
 - Open `GTAAudioFix.sln` in Visual Studio 2022, select `Release | x64`, build.
 - Or build from a Developer Command Prompt with `msbuild GTAAudioFix.sln /p:Configuration=Release /p:Platform=x64`.
-- Output: `x64\Release\version.dll`, also copied to `version.dll` in the project root.
+- Output: `x64\Release\version.dll`.
 - The project uses MSVC v143, C++20, static CRT (`MultiThreaded`), `VersionProxy.def`, and depends only on `KERNEL32.dll` and `USER32.dll`.
 
 Original packages built with MinGW-w64 / w64devkit (GCC 16.2):
