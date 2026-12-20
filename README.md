@@ -4,12 +4,6 @@
 
 ![GTAAudioFix banner](banner.png)
 
-## What is GTAAudioFix?
-
-GTAAudioFix is a small fix for **GTA III – The Definitive Edition** and **GTA Vice City – The Definitive Edition** that stops game sounds from slowly disappearing during long play sessions. It also repairs old save files that are already affected by the problem.
-
-One single `version.dll` works for both games. When the game starts, the DLL recognizes which game is running and applies the correct settings automatically.
-
 ## The problem
 
 Both games keep a short list of temporary script sounds, such as breaking glass, bullets hitting walls, shell casings, payphones and mission sound effects. The list has only 40 slots.
@@ -89,22 +83,6 @@ msbuild GTAAudioFix.sln /p:Configuration=Release /p:Platform=x64
 ```
 
 The DLL has no external runtime dependencies beyond Windows system libraries (`KERNEL32.dll` and `USER32.dll`).
-
-## Project files
-
-- `GTAAudioFix\GameLayout.h/.cpp` — game-specific memory layout and executable detection.
-- `GTAAudioFix\AudioFix.h/.cpp` — hooks, leak cleanup and looping sound restoration.
-- `GTAAudioFix\VersionProxy.h/.cpp` and `VersionProxy.def` — proxy for all 17 exports of the system `version.dll`.
-- `GTAAudioFix\Log.h/.cpp` — logging to `%TEMP%\GTAAudioFix.log`.
-- `GTAAudioFix\DllMain.h/.cpp` — DLL entry point.
-- `GTAAudioFix\GTAAudioFix.rc`, `resource.h` — version resource (version 1.0.0.0).
-- `GTAAudioFix\GTAAudioFix.manifest` — application manifest (version 1.0.0.0).
-- `FOR_AI_AGENTS.md` — detailed technical guide for developers and AI agents.
-
-## Version and credits
-
-- **Version:** 1.0.0.0 (stored in both the Windows manifest and the DLL version resource).
-- **Credits:** Cranch, Flet Shot.
 
 ## Limitations
 
